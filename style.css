@@ -7,15 +7,26 @@
 }
 :root{
     -font-size:  2rem; 
+    -item-colo-bg:#fff;
+    text-color:12px;
+
 
 }
 h1{
      color: #000;
      font-size: var(font-size);
+     text-align: center;
+     padding: 20px 20px;
+}
+p{
+     padding: 10px;
+     letter-spacing: 2px;
+     font-size: var(text-color);
+
 }
  img{
-     width: 300px;
-      height: 300px;
+     width: 200px;
+      height: 200px;
  }
  body{
      background-image: url(./img/bg.jpg);
@@ -23,4 +34,22 @@ h1{
      background-repeat: no-repeat;
      background-size: cover;
      }
-  
+ 
+     .content
+{
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     margin-top: 30px;
+}     /* DESING ITME  */
+     
+      .item
+      {
+         margin: 10px;
+         background-color: #fff;
+         padding: 10px;
+         text-align: center;
+        
+      }
+       
+       
