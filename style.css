@@ -16,7 +16,9 @@ h1{
      color: #000;
      font-size: var(font-size);
      text-align: center;
-     padding: 20px 20px;
+        font-weight: 400;
+        margin-top: 50px;
+
 }
 p{
      padding: 10px;
@@ -40,29 +42,52 @@ p{
      display: flex;
      align-items: center;
      justify-content: center;
-     margin-top: 30px;
+     margin-top: 20px;
 }     /* DESING ITME  */
      
       .item
       {
-         margin: 10px;
+   padding: 5px;
          background-color: #fff;
-         padding: 10px;
-         text-align: center;
-        
+          text-align: center; 
+           justify-content: center;
+           margin: 30px;
+          
       }
        
         /*  rotate  */
          .item-1{
-             
-         }
+               transform: rotate(-8deg);
+   margin-right: 20px;
+            }
           .item-2{
+            transform:rotate(11deg);
              
          }
            .item-3{
              
+            transform: rotate(-8deg);
          }
            .item-4{
-             
+              transform: rotate(11deg);
+              max-width: ;
          }
          
+    @media screen and (  max-width: 500px) {
+         .content{
+             flex-wrap: wrap; 
+              
+         }
+          .item{
+             transform: rotate(0); 
+
+          }
+          img{
+             width: 100%;
+          }
+           .item{
+             width: 100%;
+             object-position: center;
+            object-fit: cover;
+           }
+    }
